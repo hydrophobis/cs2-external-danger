@@ -1,6 +1,6 @@
 namespace offsets
 {
-	constexpr int dumpedBuildNumber = 14182;
+	constexpr int dumpedBuildNumber = 14202;
 
 	// client.dll
 	inline DWORD entityList;
@@ -28,14 +28,14 @@ namespace offsets
 		constexpr std::ptrdiff_t m_vOldOrigin = 0x14A4; // Vector
 		constexpr std::ptrdiff_t m_iHealth = 0x34C; // int32
 		constexpr std::ptrdiff_t m_iTeamNum = 0x3E7; // uint8
-		constexpr std::ptrdiff_t m_bIsScoped = 0x1EA0; // bool
-		constexpr std::ptrdiff_t m_ArmorValue = 0x1ECC; // int32
-		constexpr std::ptrdiff_t m_bIsDefusing = 0x1EA2; // bool
+		constexpr std::ptrdiff_t m_bIsScoped = 0x1ED0; // bool
+		constexpr std::ptrdiff_t m_ArmorValue = 0x1F00; // int32
+		constexpr std::ptrdiff_t m_bIsDefusing = 0x1ED2; // bool
 		constexpr std::ptrdiff_t m_vecAbsVelocity = 0x3F8; // Vector
 
 		constexpr std::ptrdiff_t m_pGameSceneNode = 0x330; // CGameSceneNode*
 		
-		constexpr std::ptrdiff_t m_entitySpottedState = 0x1E88; // EntitySpottedState_t
+		constexpr std::ptrdiff_t m_entitySpottedState = 0x1EB8; // EntitySpottedState_t
 		constexpr std::ptrdiff_t m_bSpottedByMask = 0xC; // uint32[2] - EntitySpottedState_t
 		
 		constexpr std::ptrdiff_t m_flFlashOverlayAlpha = 0x1504;
@@ -45,14 +45,14 @@ namespace offsets
 		constexpr std::ptrdiff_t m_aimPunchAngle = 0x177C;
 		constexpr std::ptrdiff_t m_aimPunchAngleVel = 0x1788;
 		constexpr std::ptrdiff_t m_aimPunchCache = 0x1794;
-		constexpr std::ptrdiff_t m_iShotsFired = 0x1EB4;
+		constexpr std::ptrdiff_t m_iShotsFired = 0x1EE8;
 		
 		constexpr std::ptrdiff_t m_pAimPunchServices = 0x1598;
 		constexpr std::ptrdiff_t m_predictableBaseAngle = 0x50;
 		constexpr std::ptrdiff_t m_unpredictableBaseAngle = 0xA4;
 		
-		constexpr std::ptrdiff_t m_angEyeAngles = 0x35F0;
-		constexpr std::ptrdiff_t m_iIDEntIndex = 0x36CC;
+		constexpr std::ptrdiff_t m_angEyeAngles = 0x3630;
+		constexpr std::ptrdiff_t m_iIDEntIndex = 0x370C;
 		
 		constexpr std::ptrdiff_t m_pWeaponServices = 0x12F0; // CPlayer_WeaponServices*
 		constexpr std::ptrdiff_t m_hActiveWeapon = 0x60; // CHandle<C_BasePlayerWeapon> - CPlayer_WeaponServices
@@ -60,7 +60,7 @@ namespace offsets
 		constexpr std::ptrdiff_t m_Item = 0x50; // C_EconItemView - C_AttributeContainer
 		constexpr std::ptrdiff_t m_iItemDefinitionIndex = 0x1BA; // uint16 - C_EconItemView
 		constexpr std::ptrdiff_t m_iClip1 = 0x1928; // int32 - C_BasePlayerWeapon
-		constexpr std::ptrdiff_t m_bInReload = 0x1A3C; // bool - C_CSWeaponBase
+		constexpr std::ptrdiff_t m_bInReload = 0x1A7C; // bool - C_CSWeaponBase
 		constexpr std::ptrdiff_t m_pObserverServices = 0x1308; // CPlayer_ObserverServices*
 	}
 
@@ -91,9 +91,9 @@ namespace offsets
 	{
 		const std::string viewMatrix = "48 8D 0D ?? ?? ?? ?? 48 C1 E0 06";
 		const std::string globalVars = "48 89 15 ?? ?? ?? ?? 48 89 42";
-		const std::string entityList = "48 8B 0D ?? ?? ?? ?? 48 89 7C 24 ?? 8B FA C1 EB";
+		const std::string entityList = "48 89 0D ?? ?? ?? ?? E9 ?? ?? ?? ?? CC";
 		const std::string localPlayerController = "48 8B 05 ?? ?? ?? ?? 41 89 BE";
-		const std::string plantedC4 = "48 8b 1d ?? ?? ?? ?? 45 32 f6";
+		const std::string plantedC4 = "48 8B 05 ?? ?? ?? ?? 45 32 C0 48 85 C0 74 ?? 44 38 80";
 		const std::string weaponC4 =
 			"48 89 05 ?? ?? ?? ?? "
 			"F7 C1 ?? ?? ?? ?? "
