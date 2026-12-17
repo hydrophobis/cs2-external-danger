@@ -413,3 +413,5 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
+
+/src/danger_config.json
